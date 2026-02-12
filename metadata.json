@@ -1,0 +1,5 @@
+{
+  "name": "PSAV - Personal Sovereign AI Vault",
+  "description": "A sovereign, encrypted, identity-bound AI state layer dashboard. Manage your AI interaction logs, consent scopes, and audit trails.",
+  "requestFramePermissions": []
+}
